@@ -103,7 +103,7 @@ def compose_question_on_image(image_path, question, output_path, style="default"
     draw.rounded_rectangle([box_x1, box_y1, box_x2, box_y2], radius=16, fill=bg_color)
 
     # Subject/Type label
-    q_type = question.get("type", "\u9898\u76ee")
+    q_type = question.get("type", "题目")
     q_subject = question.get("subject", "")
     label_text = (q_subject + " \u00b7 " + q_type) if q_subject else q_type
     label_font = _get_font(100)
@@ -192,7 +192,7 @@ def create_question_card(question: Dict[str, Any], output_dir: str, style: str =
     content_w = W - 2 * box_margin
     y = box_margin + 40
 
-    label = f"{question.get('subject', '')} \u00b7 {question.get('type', '\u9898\u76ee')}"
+    label = f"{question.get('subject', '')} \u00b7 {question.get('type', '题目')}"
     label_font = _get_font(80)
     draw.text((content_x, y), label, fill=(100, 200, 255), font=label_font)
     y += 60
