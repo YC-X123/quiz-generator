@@ -1,0 +1,119 @@
+[
+  {
+    "id": "default",
+    "name": "默认模板",
+    "font_family": "simkai.ttf",
+    "font_size_title": 120,
+    "font_size_content": 100,
+    "font_size_options": 80,
+    "text_align": "center",
+    "options_layout": "2x2",
+    "elements": [
+      {
+        "id": "title",
+        "label": "标题",
+        "x": 286,
+        "y": 24,
+        "w": 680,
+        "h": 60,
+        "font_size": 40,
+        "font_family": "msyh.ttc",
+        "color": "#FFC832",
+        "align": "center"
+      },
+      {
+        "id": "content",
+        "label": "题目",
+        "x": 284,
+        "y": 130,
+        "w": 680,
+        "h": 200,
+        "font_size": 42,
+        "font_family": "msyh.ttc",
+        "color": "#FFFFFF",
+        "align": "center"
+      },
+      {
+        "id": "option_a",
+        "label": "选项A",
+        "x": 96,
+        "y": 297,
+        "w": 320,
+        "h": 60,
+        "font_size": 36,
+        "font_family": "msyh.ttc",
+        "color": "#FFFFFF",
+        "align": "left"
+      },
+      {
+        "id": "option_b",
+        "label": "选项B",
+        "x": 710,
+        "y": 294,
+        "w": 320,
+        "h": 60,
+        "font_size": 36,
+        "font_family": "msyh.ttc",
+        "color": "#FFFFFF",
+        "align": "left"
+      },
+      {
+        "id": "option_c",
+        "label": "选项C",
+        "x": 93,
+        "y": 453,
+        "w": 320,
+        "h": 60,
+        "font_size": 36,
+        "font_family": "msyh.ttc",
+        "color": "#FFFFFF",
+        "align": "left"
+      },
+      {
+        "id": "option_d",
+        "label": "选项D",
+        "x": 715,
+        "y": 445,
+        "w": 320,
+        "h": 60,
+        "font_size": 36,
+        "font_family": "msyh.ttc",
+        "color": "#FFFFFF",
+        "align": "left"
+      }
+    ]
+  },
+  {
+    "id": "clean",
+    "name": "简洁模板",
+    "font_family": "msyh.ttc",
+    "font_size_title": 36,
+    "font_size_content": 38,
+    "font_size_options": 32,
+    "text_align": "left",
+    "options_layout": "vertical",
+    "bg_opacity": 200
+  },
+  {
+    "id": "large",
+    "name": "大字模板",
+    "font_family": "msyh.ttc",
+    "font_size_title": 100,
+    "font_size_content": 100,
+    "font_size_options": 80,
+    "text_align": "center",
+    "options_layout": "2x2",
+    "bg_opacity": 160
+  },
+  {
+    "id": "modern",
+    "name": "现代模板",
+    "font_family": "simhei.ttf",
+    "font_size_title": 44,
+    "font_size_content": 46,
+    "font_size_options": 38,
+    "text_align": "center",
+    "options_layout": "2x2",
+    "bg_opacity": 180
+  }
+]

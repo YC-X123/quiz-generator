@@ -1,0 +1,12 @@
+﻿{
+  "build": {
+    "builder": "DOCKERFILE",
+    "dockerfilePath": "./Dockerfile"
+  },
+  "deploy": {
+    "startCommand": "",
+    "healthcheckPath": "/api/prompt-options",
+    "healthcheckTimeout": 30,
+    "restartPolicyType": "always"
+  }
+}

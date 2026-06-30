@@ -1,0 +1,19 @@
+﻿version: '3.8'
+
+services:
+  app:
+    build: .
+    ports:
+      - "8540:8540"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-sk-ae717b39768c43d38ada55ee556a3f29}
+      - OPENAI_BASE_URL=${OPENAI_BASE_URL:-https://api.deepseek.com/v1}
+      - JWT_SECRET=${JWT_SECRET:-l1BUxQ63dtF8bGoZXLCHuEbyh0xNs7CAQEYSqJUvJhcBWZCglB}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8540/api/prompt-options')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
